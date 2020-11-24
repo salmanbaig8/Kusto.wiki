@@ -5,3 +5,13 @@ Perf
             counterName == “% processor Time”
            )
 And counterValue > 0 
+
+
+Perf
+| take 10  pulls 10 rows
+
+Perf
+| limit 10
+
+Perf
+| count
